@@ -1,7 +1,6 @@
 # brollian
 
-Rust lints for the review comments **clippy does not cover** — and, in two cases, actively
-works against.
+Rust lints for the review comments **clippy does not cover**.
 
 Each rule here was written by hand in review often enough to be worth mechanizing, and was
 checked against a real corpus before being added: a few hundred review comments across
@@ -38,7 +37,7 @@ for a human or an agent reading a diff.
 
 | rule | tier | flags | why clippy can't |
 |---|---|---|---|
-| `ignored-errors` | deny | `if let Err(e) = x { <only logging> }` | no lint exists, and `let_underscore_must_use` fires on the `let _ = x.inspect_err(..)` that fixes it |
+| `ignored-errors` | deny | `if let Err(e) = x { <only logging> }` | no lint exists |
 | `pseudo-builder` | deny | a constructor plus chained by-value `self -> Self` setters | no lint exists; `new_without_default` and `return_self_not_must_use` fire nearby but ask for unrelated things |
 | `error-naming` | deny | an error type not named `…Error`, or named for a subsystem rather than the operation | `enum_variant_names` is about variants sharing an affix, not about what the type is called |
 | `newtype-privacy` | deny | a newtype whose inner field is `pub` | no lint exists; the wrapper still compiles, it just stops separating anything |

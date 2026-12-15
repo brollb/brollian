@@ -3,9 +3,7 @@
 //! Both forms discard the error. The `if let` reads like handling, so a reader has to
 //! check the body to learn that nothing recovers; `let _ =` says so at the binding.
 //!
-//! Clippy has no lint for this, and its nearest neighbour is hostile to it:
-//! `let_underscore_must_use` fires on the very `let _ = x.inspect_err(..)` this asks for,
-//! because `inspect_err` hands the `Result` back.
+//! Clippy has no lint for this.
 
 use syn::spanned::Spanned;
 use syn::visit::{self, Visit};
