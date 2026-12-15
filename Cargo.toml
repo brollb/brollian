@@ -2,6 +2,10 @@
 name = "brollian"
 version = "0.1.0"
 edition = "2021"
+description = "Rust lints for the review comments clippy does not cover"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/brollb/brollian"
+readme = "README.md"
 
 [dependencies]
 anyhow = "1"
