@@ -1,0 +1,16 @@
+[package]
+name = "brollian"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+proc-macro2 = { version = "1", features = ["span-locations"] }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+syn = { version = "2", features = ["full", "visit", "extra-traits"] }
+walkdir = "2"
+
+[profile.release]
+strip = true

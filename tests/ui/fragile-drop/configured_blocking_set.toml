@@ -1,0 +1,3 @@
+[fragile-drop]
+blocking = ["block_on"]
+replace-blocking = true

@@ -1,0 +1,2 @@
+[ignored-errors]
+methods = ["record_failure"]

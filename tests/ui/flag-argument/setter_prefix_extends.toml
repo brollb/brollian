@@ -1,0 +1,2 @@
+[flag-argument]
+setter-prefixes = ["apply_"]

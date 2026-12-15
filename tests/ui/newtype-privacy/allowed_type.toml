@@ -1,0 +1,2 @@
+[newtype-privacy]
+allow-types = ["RawBytes"]

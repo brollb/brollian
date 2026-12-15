@@ -1,0 +1,2 @@
+[visibility]
+allow-types = ["Client"]

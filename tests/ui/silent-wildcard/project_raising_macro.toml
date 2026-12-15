@@ -1,0 +1,2 @@
+[silent-wildcard]
+raising-macros = ["refuse"]
